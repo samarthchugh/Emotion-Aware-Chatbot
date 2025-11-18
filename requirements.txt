@@ -1,0 +1,12 @@
+tensorflow
+kaggle
+opencv-python
+streamlit
+Pillow
+altair
+ipykernel
+numpy
+google-generativeai
+dotenv
+pandas
+gradio
