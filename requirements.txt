@@ -1,8 +1,6 @@
 tensorflow
 kaggle
 opencv-python
-streamlit
-Pillow
 altair
 ipykernel
 numpy
