@@ -1,10 +1,11 @@
 tensorflow
 kaggle
 opencv-python
-altair
 ipykernel
 numpy
 google-generativeai
 dotenv
 pandas
 gradio
+pillow
+plotly
