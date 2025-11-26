@@ -255,7 +255,7 @@ with gr.Blocks(theme=gr.themes.Soft()) as demo:
             logs_out = gr.Dataframe(label="Logs", interactive=False)
             plot_out = gr.Plot(label="Emotion Frequency Chart")
             refresh_btn = gr.Button("Refresh Logs")
-            download_btn = gr.DownloadButton(label="Download Logs CSV")
+            # download_btn = gr.DownloadButton(label="Download Logs CSV")
             clear_btn = gr.Button("Clear Logs")
             clear_msg = gr.Textbox(label="Clear Log Status")
 
@@ -271,7 +271,7 @@ with gr.Blocks(theme=gr.themes.Soft()) as demo:
 
             refresh_btn.click(
                 fn=load_logs_ui,
-                outputs=[logs_out, plot_out, download_btn]
+                outputs=[logs_out, plot_out]
             )
 
             clear_btn.click(
